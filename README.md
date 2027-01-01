@@ -1,19 +1,19 @@
 # Day-1
-# HTML Fundamentals Practice Project
+# Spotify Song Page — "She Doesn't Mind" (Day 1)
 
-A beginner web page built to practice core HTML structure, text formatting, links, and media elements.
+A beginner HTML project recreating a Spotify-style song page for Sean Paul's *"She Doesn't Mind"*, featuring clickable album artwork, full lyrics, and a nested list of popular tracks.
+
+## Live Demo
+
+View the live site here: [https://devcarlos-x.github.io/Day-1/](https://devcarlos-x.github.io/Day-1/)
 
 ## What I Learned
 
-- **HTML Heading Elements:** Structuring page hierarchy and section titles using `<h1>` through `<h6>`.
-- **HTML Paragraph Elements:** Organizing body text cleanly with `<p>` tags.
-- **Self-Closing Tags:** Using void elements like `<br />` and `<hr />` that do not require a separate closing tag.
-- **The List Element:** Creating both ordered (`<ol>`) and unordered (`<ul>`) lists with list items (`<li>`).
-- **Nesting and Indentation:** Placing elements inside one another properly and keeping code readable with consistent indentation.
-- **Anchor Elements:** Adding clickable hyperlinks to external pages or other sections using `<a>` and the `href` attribute.
-- **Image Elements:** Embedding images onto the page using `<img>` along with `src` and `alt` attributes.
-
-## How to View
-
-1. Clone or download this repository.
-2. Open the `index.html` file in any web browser.
+- **HTML Heading Elements:** Structuring the page title, song title, and sections (`Lyrics`, `Credits`, `Popular Tracks`) using `<h1>` through `<h3>`.
+- **HTML Paragraph Elements:** Formatting multi-verse song lyrics inside `<p>` tags.
+- **Self-Closing Tags:** Using `<hr />` to divide sections and `<br />` to separate lyric lines.
+- **The List Element:** Building an unordered list (`<ul>`) for the artist and an ordered list (`<ol>`) for their top 5 songs.
+- **Nesting and Indentation:** Nesting an ordered list inside a list item (`<li>`) and wrapping an image inside a link (`<a>`) with clean indentation.
+- **Anchor Elements:** Linking the album cover directly to the track on Spotify using `<a>` and `href`.
+- **Image Elements:** Displaying the album cover using `<img>` with `src`, `height`, and `alt` attributes.
+- **GitHub Pages Deployment:** Hosting a static HTML site live on the web.
